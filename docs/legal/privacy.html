@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 — TurboDL</title>
+<style>
+body{margin:0;background:#0e1116;color:#e8ecf2;line-height:1.8;
+ font-family:-apple-system,"Segoe UI","Microsoft YaHei UI",sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:46px 22px 80px}
+a{color:#4a9eff;text-decoration:none}
+h1{font-size:26px;margin:0 0 6px}
+h2{font-size:17px;margin:32px 0 8px;color:#cfe0f5}
+p{margin:8px 0;font-size:14.5px;color:#b7c0cd}
+.top{font-size:13px;color:#8b95a5;margin-bottom:30px}
+.back{display:inline-block;margin-bottom:22px;font-size:13px;color:#8b95a5}
+.notice{background:#161b23;border:1px solid #232b38;border-radius:10px;
+ padding:14px 16px;font-size:13.5px;color:#b7c0cd;margin:18px 0}
+code{background:#1d232d;padding:1px 6px;border-radius:4px;font-size:13px}
+</style></head><body><div class="wrap">
+<a class="back" href="../index.html">← 返回首页</a>
+<h1>隐私政策</h1>
+<p class="top">版本 1.0　生效日期：2026-12-19</p>
+
+<div class="notice">一句话总结：TurboDL 不收集你的任何个人数据，所有下载行为都只发生在你的电脑和你指定的服务器之间。</div>
+
+<h2>一、我们不收集什么</h2>
+<p>1. 不收集账号、手机号、邮箱、身份证等身份信息（购买时的支付信息由支付平台处理，我们只收到订单号与你填写的用于签发的称呼）。</p>
+<p>2. 不收集下载历史、文件名、访问过的网址。</p>
+<p>3. 不含统计 SDK、不含崩溃上报、不含广告组件、不做设备指纹。</p>
+
+<h2>二、本机保存了哪些数据</h2>
+<p>以下文件只存在你的电脑上，不会上传：</p>
+<p>1. <code>data/config.json</code> —— 你的设置（保存目录、连接数、代理等）。</p>
+<p>2. <code>data/tasks.json</code> —— 任务列表，用于下次启动恢复未完成任务。</p>
+<p>3. <code>data/license.json</code> —— 授权码与试用起点。</p>
+<p>4. <code>&lt;文件名&gt;.tdl.json</code> —— 每个进行中任务的进度，完成后自动删除。</p>
+<p>5. 注册表 <code>HKCU\Software\TurboDL</code> —— 仅一个数值：首次运行时间，用于试用计时。</p>
+<p>删除程序目录下的 data 文件夹即可清空上述本地数据。</p>
+
+<h2>三、联网行为</h2>
+<p>1. 下载时，本软件直接连接你填写的 URL 所在服务器，仅发送标准的 HTTP 请求头（含 User-Agent，可自行修改）。</p>
+<p>2. 授权校验使用内置公钥在本地完成，不联网、不请求任何授权服务器。</p>
+<p>3. 若你主动点击“购买 Pro”或帮助链接，会用系统默认浏览器打开对应网页，此后适用该网站的隐私政策。</p>
+<p>4. 本软件不主动检查更新，除非你在设置中开启（开启后仅请求一个静态 JSON 文件）。</p>
+
+<h2>四、第三方</h2>
+<p>本软件不含任何第三方 SDK。你使用代理服务器时，流量会经过你配置的代理，其隐私实践由该代理服务方负责。</p>
+
+<h2>五、儿童</h2>
+<p>本软件不面向 14 周岁以下儿童，也不会有意收集其信息（本软件不收集任何信息）。</p>
+
+<h2>六、你的权利</h2>
+<p>由于我们不持有你的个人数据，不存在“查询、更正、删除个人数据”的请求对象。若你对本地数据有疑问，直接删除 data 目录即可。</p>
+
+<h2>七、变更</h2>
+<p>本政策变更时会在新版本安装包内更新本文件，并在更新说明中提示。</p>
+
+<div class="notice">联系方式：<a href="mailto:support@turbodl.example.com">support@turbodl.example.com</a></div>
+</div></body></html>
