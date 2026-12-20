@@ -5,5 +5,5 @@
   "url": "https://github.com/fanjiaxiangyyds/TurboDL/releases/download/v2.1.0/TurboDL.exe",
   "page": "https://github.com/fanjiaxiangyyds/TurboDL/releases/latest",
   "sha256": "421510557bb083760e9ae0cfee61acc503bb4feac17c9c114bde34afc058c6ea",
-  "notes": "多源聚合、精确限速、SHA256 校验、代理支持、授权码激活"
+  "notes": "块队列、多源聚合、精确限速、SHA256 校验、代理支持，全部功能免费"
 }
